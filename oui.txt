@@ -2193,7 +2193,7 @@
 0008AB     (base 16)		EnerLinx.com, Inc.
 0008AC     (base 16)		 BST GmbH
 0008AD     (base 16)		Toyo-Linx Co., Ltd.
-0008AE     (base 16)		PacketFront Network Products AB
+0008AE     (base 16)		Waystream AB
 0008AF     (base 16)		Novatec Corporation
 0008B0     (base 16)		HUBER+SUHNER BKtel GmbH
 0008B1     (base 16)		ProQuent Systems
@@ -11843,7 +11843,7 @@
 00A054     (base 16)		Private
 00A055     (base 16)		Data Device Corporation
 00A056     (base 16)		MICROPROSS
-00A057     (base 16)		LANCOM Systems GmbH
+00A057     (base 16)		Rohde & Schwarz Networks and Cybersecurity GmbH
 00A058     (base 16)		GLORY, LTD.
 00A059     (base 16)		HAMILTON HALLMARK
 00A05A     (base 16)		KOFAX IMAGE PRODUCTS
@@ -12422,6 +12422,7 @@
 00CD90     (base 16)		MAS Elektronik AG
 00CDFE     (base 16)		Apple, Inc.
 00CE30     (base 16)		Express LUCK Industrial Ltd.
+00CE39     (base 16)		MeLE Technologies(Shenzhen)Co.,Ltd.
 00CF1C     (base 16)		Communication Machinery Corporation
 00CFC0     (base 16)		China Mobile Group Device Co.,Ltd.
 00D000     (base 16)		FERRAN SCIENTIFIC, INC.
@@ -13043,6 +13044,7 @@
 00FC8B     (base 16)		Amazon Technologies Inc.
 00FC8D     (base 16)		Hitron Technologies. Inc
 00FCBA     (base 16)		Cisco Systems, Inc
+00FD05     (base 16)		Silicon Laboratories
 00FD22     (base 16)		Cisco Systems, Inc
 00FD45     (base 16)		Hewlett Packard Enterprise 
 00FD4C     (base 16)		NEVATEC
@@ -13240,6 +13242,7 @@
 046E02     (base 16)		OpenRTLS Group
 046E49     (base 16)		TaiYear Electronic Technology (Suzhou) Co., Ltd
 046ECB     (base 16)		zte corporation
+046EE5     (base 16)		HI-POWER Solution CO.,LTD.
 046F00     (base 16)		LG Electronics
 047056     (base 16)		Arcadyan Corporation
 0470BC     (base 16)		Globalstar Inc.
@@ -13262,6 +13265,7 @@
 0479FD     (base 16)		Ciena Corporation
 047A0B     (base 16)		Beijing Xiaomi Electronics Co., Ltd.
 047AAE     (base 16)		Huawei Device Co., Ltd.
+047B43     (base 16)		IEEE Registration Authority
 047BCB     (base 16)		Universal Global Scientific Industrial., Ltd
 047C16     (base 16)		Micro-Star INTL CO., LTD.
 047D50     (base 16)		Shenzhen Kang Ying Technology Co.Ltd.
@@ -13298,6 +13302,7 @@
 0494A1     (base 16)		CATCH THE WIND INC
 0494E9     (base 16)		FAXedge Technologies, LLC
 049573     (base 16)		zte corporation
+04958E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 0495E6     (base 16)		Tenda Technology Co.,Ltd.Dongguan branch
 049645     (base 16)		WUXI SKY CHIP INTERCONNECTION TECHNOLOGY CO.,LTD.
 049790     (base 16)		Lartech telecom LLC
@@ -14036,6 +14041,7 @@
 08F4AB     (base 16)		Apple, Inc.
 08F4F0     (base 16)		Cisco Systems, Inc
 08F606     (base 16)		zte corporation
+08F679     (base 16)		Huawei Device Co., Ltd.
 08F69C     (base 16)		Apple, Inc.
 08F6F8     (base 16)		GET Engineering
 08F728     (base 16)		GLOBO Multimedia Sp. z o.o. Sp.k.
@@ -14155,6 +14161,7 @@
 0C43F9     (base 16)		Amazon Technologies Inc.
 0C44C0     (base 16)		zte corporation
 0C45BA     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+0C45C6     (base 16)		IEEE Registration Authority
 0C469D     (base 16)		MS Sedco
 0C473D     (base 16)		Hitron Technologies. Inc
 0C47A9     (base 16)		IEEE Registration Authority
@@ -14260,6 +14267,7 @@
 0C8408     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 0C8411     (base 16)		A.O. Smith Water Products
 0C8447     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
+0C8473     (base 16)		Bouffalo Lab (Nanjing) Co., Ltd.
 0C8484     (base 16)		Zenovia Electronics Inc.
 0C84DC     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 0C8509     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
@@ -14307,6 +14315,7 @@
 0C9838     (base 16)		Xiaomi Communications Co Ltd
 0C9A3C     (base 16)		Intel Corporate
 0C9A42     (base 16)		FN-LINK TECHNOLOGY LIMITED
+0C9AAC     (base 16)		Cisco Meraki
 0C9AE6     (base 16)		SZ DJI TECHNOLOGY CO.,LTD
 0C9B13     (base 16)		Shanghai Magic Mobile Telecommunication Co.Ltd.
 0C9B78     (base 16)		Extreme Networks, Inc.
@@ -14317,7 +14326,7 @@
 0CA06C     (base 16)		Industrial Cyber Sensing Inc.
 0CA138     (base 16)		BLiNQ Networks Inc.
 0CA280     (base 16)		FN-LINK TECHNOLOGY Ltd.
-0CA2F4     (base 16)		Chameleon Technology (UK) Limited
+0CA2F4     (base 16)		Verve Energy Technology
 0CA3B2     (base 16)		Apple, Inc.
 0CA402     (base 16)		Alcatel-Lucent IPD
 0CA42A     (base 16)		OB Telecom Electronic Technology Co., Ltd
@@ -14494,6 +14503,7 @@
 1005CA     (base 16)		Cisco Systems, Inc
 1005E1     (base 16)		Nokia
 10061C     (base 16)		Espressif Inc.
+100628     (base 16)		SPECTRA LOGIC
 100645     (base 16)		Sagemcom Broadband SAS
 100648     (base 16)		IEEE Registration Authority
 1006ED     (base 16)		Cisco Systems, Inc
@@ -14546,6 +14556,7 @@
 102279     (base 16)		ZeroDesktop, Inc.
 102381     (base 16)		Barrot Technology Co.,LTD
 102407     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+102513     (base 16)		LG Electronics
 1025CE     (base 16)		ELKA - Torantriebe GmbH u. Co. Betriebs KG
 102779     (base 16)		Sadel S.p.A.
 1027BE     (base 16)		TVIP
@@ -14791,6 +14802,7 @@
 10A879     (base 16)		Intel Corporate
 10A932     (base 16)		Beijing Cyber Cloud Technology Co. ,Ltd.
 10ABC9     (base 16)		Samsung Electronics Co.,Ltd
+10AC64     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 10AE60     (base 16)		Amazon Technologies Inc.
 10AEA5     (base 16)		Duskrise inc.
 10AF78     (base 16)		Shenzhen ATUE Technology Co., Ltd
@@ -14871,6 +14883,7 @@
 10D38A     (base 16)		Samsung Electronics Co.,Ltd
 10D542     (base 16)		Samsung Electronics Co.,Ltd
 10D561     (base 16)		Tuya Smart Inc.
+10D605     (base 16)		FN-LINK TECHNOLOGY Ltd.
 10D657     (base 16)		Siemens Industrial Automation Products Ltd., Chengdu
 10D680     (base 16)		Tendyron Corporation
 10D7B0     (base 16)		Sagemcom Broadband SAS
@@ -15209,6 +15222,7 @@
 149F43     (base 16)		Cisco Meraki
 149FB6     (base 16)		GUANGDONG GENIUS TECHNOLOGY CO., LTD.
 149FE8     (base 16)		Lenovo Mobile Communication Technology Ltd.
+14A07D     (base 16)		Microchip Technology Inc.
 14A0F8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 14A1BF     (base 16)		ASSA ABLOY Korea Co., Ltd Unilock
 14A1DF     (base 16)		China Mobile Group Device Co.,Ltd.
@@ -15262,6 +15276,7 @@
 14BC68     (base 16)		Cisco Systems, Inc
 14BD61     (base 16)		Apple, Inc.
 14BEFC     (base 16)		Nanjing Jiahao Technology Co., Ltd.
+14BF9A     (base 16)		HavocAI, Inc.
 14C03E     (base 16)		Commscope
 14C050     (base 16)		GUANGDONG GENIUS TECHNOLOGY CO., LTD.
 14C089     (base 16)		DUNE HD LTD
@@ -15343,6 +15358,7 @@
 14F287     (base 16)		Apple, Inc.
 14F28E     (base 16)		ShenYang ZhongKe-Allwin Technology Co.LTD
 14F42A     (base 16)		Samsung Electronics Co.,Ltd
+14F474     (base 16)		Network Orbiter Private Limited
 14F592     (base 16)		Shenzhen SDG DONZHI Technology Co., Ltd
 14F5F9     (base 16)		HUNAN FN-LINK TECHNOLOGY LIMITED
 14F65A     (base 16)		Xiaomi Communications Co Ltd
@@ -15406,6 +15422,7 @@
 18204C     (base 16)		Kummler+Matter AG
 1820A6     (base 16)		Sage Co., Ltd.
 1820D5     (base 16)		Commscope
+182162     (base 16)		New H3C Technologies Co., Ltd
 182195     (base 16)		Samsung Electronics Co.,Ltd
 18227E     (base 16)		Samsung Electronics Co.,Ltd
 182439     (base 16)		YIPPEE ELECTRONICS CP.,LIMITED
@@ -15424,6 +15441,7 @@
 182CB4     (base 16)		Nectarsoft Co., Ltd.
 182D98     (base 16)		Jinwoo Industrial system
 182DF7     (base 16)		JY COMPANY
+182F58     (base 16)		Veritech LLC
 183009     (base 16)		Woojin Industrial Systems Co., Ltd.
 18300C     (base 16)		Hisense Electric Co.,Ltd
 18314F     (base 16)		AIDIN ROBOTICS
@@ -15557,6 +15575,7 @@
 187532     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 187758     (base 16)		Audoo Limited (UK)
 1878D4     (base 16)		Verizon 
+18797C     (base 16)		Fujitsu Limited
 1879A2     (base 16)		GMJ ELECTRIC LIMITED
 1879FD     (base 16)		zte corporation
 187A3B     (base 16)		Hewlett Packard Enterprise
@@ -15588,6 +15607,7 @@
 188740     (base 16)		Xiaomi Communications Co Ltd
 188796     (base 16)		HTC Corporation
 188857     (base 16)		Beijing Jinhong Xi-Dian Information Technology Corp.
+188947     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
 18895B     (base 16)		Samsung Electronics Co.,Ltd
 1889A0     (base 16)		Funshion Online Technologies Co.,Ltd
 1889CF     (base 16)		TECNO MOBILE LIMITED
@@ -15633,6 +15653,7 @@
 18A4A9     (base 16)		Vanu Inc.
 18A59C     (base 16)		IEEE Registration Authority
 18A5FF     (base 16)		Arcadyan Corporation
+18A6A4     (base 16)		Edifier International
 18A6F7     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 18A788     (base 16)		Shenzhen MEK Intellisys Pte Ltd
 18A7F1     (base 16)		Qingdao Haier Technology Co.,Ltd
@@ -15796,6 +15817,7 @@
 1C0460     (base 16)		NXP Semiconductors Taiwan Ltd.
 1C05B7     (base 16)		Chongqing Trantor Technology Co., Ltd.
 1C0656     (base 16)		IDY Corporation
+1C07DD     (base 16)		FRITZ! Technology GmbH
 1C08C1     (base 16)		LG Innotek
 1C0B52     (base 16)		EPICOM S.A
 1C0B8B     (base 16)		Ubiquiti Inc
@@ -16175,6 +16197,7 @@
 1CF03E     (base 16)		Wearhaus Inc.
 1CF061     (base 16)		SCAPS GmbH
 1CF29A     (base 16)		Google, Inc.
+1CF3A3     (base 16)		TP-Link Systems Inc.
 1CF42B     (base 16)		Huawei Device Co., Ltd.
 1CF43F     (base 16)		Arcadyan Corporation
 1CF4CA     (base 16)		Private
@@ -16454,6 +16477,7 @@
 2098D8     (base 16)		Shenzhen Yingdakang Technology CO., LTD
 2098ED     (base 16)		AltoBeam Inc.
 209952     (base 16)		Xiaomi Communications Co Ltd
+2099EC     (base 16)		1AN Inc.
 209A7D     (base 16)		Sagemcom Broadband SAS
 209AE9     (base 16)		Volacomm Co., Ltd
 209BA5     (base 16)		JIAXING GLEAD Electronics Co.,Ltd
@@ -16489,6 +16513,7 @@
 20AB53     (base 16)		Motorola Mobility LLC, a Lenovo Company
 20AC9C     (base 16)		China Telecom Corporation Limited
 20AD56     (base 16)		AUMOVIO Systems, Inc.
+20AD72     (base 16)		eero inc.
 20AEB6     (base 16)		Huawei Device Co., Ltd.
 20AF1B     (base 16)		SteelSeries ApS
 20B001     (base 16)		Vantiva Technologies Belgium
@@ -16636,6 +16661,7 @@
 240D65     (base 16)		Shenzhen Vsun Communication Technology Co., Ltd.
 240D6C     (base 16)		SMND
 240DC2     (base 16)		TCT mobile ltd
+240E1F     (base 16)		Qingdao Hisense Mobile Communication Technology Co.,Ltd
 240F5E     (base 16)		Shenzhen z-router Technology Co., Ltd
 240F9B     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 241064     (base 16)		Shenzhen Ecsino Tecnical Co. Ltd
@@ -17092,6 +17118,7 @@
 281D21     (base 16)		IN ONE SMART TECHNOLOGY(H,K,)LIMITED
 281DAA     (base 16)		ASTI India Private Limited
 281DFB     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+281F81     (base 16)		SOXAI Inc.
 28221E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 282246     (base 16)		Beijing Sinoix Communication Co., LTD
 282373     (base 16)		Digita
@@ -17531,6 +17558,7 @@
 2C1CF6     (base 16)		Alien Green LLC
 2C1CF7     (base 16)		Apple, Inc.
 2C1DB8     (base 16)		Commscope
+2C1DBB     (base 16)		Tuya Smart Inc.
 2C1E4F     (base 16)		Chengdu Qianli Network Technology Co., Ltd.
 2C1EEA     (base 16)		AERODEV
 2C1F23     (base 16)		Apple, Inc.
@@ -17785,6 +17813,7 @@
 2CB301     (base 16)		Honor Device Co., Ltd.
 2CB43A     (base 16)		Apple, Inc.
 2CB471     (base 16)		Tuya Smart Inc.
+2CB509     (base 16)		Mellanox Technologies, Inc.
 2CB68F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 2CB693     (base 16)		Radware
 2CB69D     (base 16)		RED Digital Cinema
@@ -17838,7 +17867,7 @@
 2CD3AD     (base 16)		Texas Instruments
 2CD444     (base 16)		FUJITSU LIMITED
 2CD748     (base 16)		Itron Inc
-2CD7FF     (base 16)		LANCOM Systems GmbH
+2CD7FF     (base 16)		Rohde & Schwarz Networks and Cybersecurity GmbH
 2CD8AE     (base 16)		Shenzhen SEI Robotics Co.,Ltd
 2CD8DE     (base 16)		AltoBeam Inc.
 2CD974     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
@@ -17870,11 +17899,13 @@
 2CE64D     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 2CE6CC     (base 16)		Ruckus Wireless
 2CE7A7     (base 16)		SJIT Co., Ltd.
+2CE847     (base 16)		eero inc.
 2CE871     (base 16)		Alert Metalguard ApS
 2CEA7F     (base 16)		Dell Inc.
 2CEADA     (base 16)		ICC Intelligent Platforms GmbH
 2CEADC     (base 16)		ASKEY COMPUTER CORP
 2CEAFC     (base 16)		Intel Corporate
+2CEB66     (base 16)		Huawei Device Co., Ltd.
 2CECA6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 2CECF7     (base 16)		Shenzhen SDMC Technology CO.,Ltd.
 2CED89     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -17917,6 +17948,7 @@
 300505     (base 16)		Intel Corporate
 30053F     (base 16)		JTI Co.,Ltd.
 30055C     (base 16)		Brother industries, LTD.
+3005C8     (base 16)		Huawei Device Co., Ltd.
 30074D     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
 30075C     (base 16)		Netis Technology Co., Ltd.
 3007A3     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
@@ -17998,6 +18030,7 @@
 303926     (base 16)		Sony Corporation
 303955     (base 16)		Shenzhen Jinhengjia Electronic Co., Ltd.
 3039A9     (base 16)		Hongshan Information Science and Technology (HangZhou) Co.,Ltd.
+3039EB     (base 16)		hanshow America Inc.
 3039F2     (base 16)		ADB Broadband Italia
 303A4A     (base 16)		eero inc.
 303A64     (base 16)		Intel Corporate
@@ -18279,6 +18312,7 @@
 30E4D8     (base 16)		Huawei Device Co., Ltd.
 30E4DB     (base 16)		Cisco Systems, Inc
 30E7BC     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+30E8B9     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 30E8E4     (base 16)		Qorvo International Pte. Ltd.
 30E98E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 30EA26     (base 16)		Sycada BV
@@ -18382,6 +18416,7 @@
 341B22     (base 16)		Grandbeing Technology Co., Ltd
 341B2D     (base 16)		Cisco Systems, Inc
 341CF0     (base 16)		Xiaomi Communications Co Ltd
+341E64     (base 16)		Huawei Device Co., Ltd.
 341E6B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 341FC4     (base 16)		Shenzhen V-Link Technology CO., LTD.
 341FE4     (base 16)		Commscope
@@ -18391,6 +18426,7 @@
 342109     (base 16)		Jensen Scandinavia AS
 3422CF     (base 16)		AUMOVIO Systems, Inc.
 342387     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
+34238E     (base 16)		eero inc.
 3423BA     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
 34243E     (base 16)		zte corporation
 34255D     (base 16)		Shenzhen Loadcom Technology Co.,Ltd
@@ -18545,6 +18581,8 @@
 347877     (base 16)		O-Net Communications (Shenzhen) Limited
 3478D7     (base 16)		Gionee Communication Equipment Co.,Ltd.
 347916     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+3479DF     (base 16)		Dell Inc.
+347A06     (base 16)		Intelbras
 347A60     (base 16)		Commscope
 347C25     (base 16)		Apple, Inc.
 347D53     (base 16)		Juniper Networks
@@ -18667,6 +18705,7 @@
 34BB26     (base 16)		Motorola Mobility LLC, a Lenovo Company
 34BC5E     (base 16)		eero inc.
 34BCA6     (base 16)		Beijing Ding Qing Technology, Ltd.
+34BCC3     (base 16)		TP-Link Systems Inc.
 34BD20     (base 16)		Hangzhou Hikrobot Technology Co., Ltd.
 34BDC8     (base 16)		Cisco Systems, Inc
 34BDF9     (base 16)		Shanghai WDK Industrial Co.,Ltd.
@@ -19650,6 +19689,7 @@
 3CEAFB     (base 16)		NSE AG
 3CECDE     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 3CECEF     (base 16)		Super Micro Computer, Inc.
+3CEF11     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 3CEF42     (base 16)		TCT mobile ltd
 3CEF8C     (base 16)		Zhejiang Dahua Technology Co., Ltd.
 3CEFA5     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
@@ -19696,6 +19736,7 @@
 4006D5     (base 16)		Cisco Systems, Inc
 4007C0     (base 16)		Railtec Systems GmbH
 400877     (base 16)		Xiaomi Communications Co Ltd
+40090C     (base 16)		Huawei Device Co., Ltd.
 400999     (base 16)		Cisco Systems, Inc
 400AE7     (base 16)		BSH Hausgeräte GmbH
 400D10     (base 16)		Commscope
@@ -20225,6 +20266,7 @@
 443E07     (base 16)		Electrolux
 443E8A     (base 16)		Texas Instruments
 443EB2     (base 16)		DEOTRON Co., LTD.
+4440AB     (base 16)		ASUSTek COMPUTER INC.
 4441F0     (base 16)		zte corporation
 444201     (base 16)		Amazon Technologies Inc.
 44422F     (base 16)		TESTOP CO.,LTD.
@@ -20418,6 +20460,7 @@
 44AEAB     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 44AF28     (base 16)		Intel Corporate
 44B176     (base 16)		Espressif Inc.
+44B208     (base 16)		Mellanox Technologies, Inc.
 44B295     (base 16)		Sichuan AI-Link Technology Co., Ltd.
 44B32D     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 44B382     (base 16)		Kuang-chi Institute of Advanced Technology
@@ -20639,6 +20682,7 @@
 483543     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 483584     (base 16)		Huawei Device Co., Ltd.
 4835AB     (base 16)		Apple, Inc.
+4835B6     (base 16)		Silicon Laboratories
 48365F     (base 16)		Wintecronics Ltd.
 483871     (base 16)		Huawei Device Co., Ltd.
 4838B6     (base 16)		Auhui Taoyun Technology Co., Ltd
@@ -20714,6 +20758,7 @@
 485FDF     (base 16)		zte corporation
 48605F     (base 16)		LG Electronics (Mobile Communications)
 4860BC     (base 16)		Apple, Inc.
+4860CB     (base 16)		Nanjing RISC-V Institute Co., Ltd.
 4861A3     (base 16)		Concern Axion JSC
 4861EE     (base 16)		Samsung Electronics Co.,Ltd
 486264     (base 16)		Arlo Technology
@@ -20722,6 +20767,7 @@
 4865EE     (base 16)		IEEE Registration Authority
 486834     (base 16)		Silicon Motion, Inc.
 48684A     (base 16)		Intel Corporate
+4868C6     (base 16)		NXP Semiconductors Germany GmbH
 486B2C     (base 16)		BBK EDUCATIONAL ELECTRONICS CORP.,LTD.
 486B91     (base 16)		Fleetwood Group Inc.
 486DBB     (base 16)		Vestel Elektronik San ve Tic. A.S.
@@ -21081,6 +21127,7 @@
 4C4553     (base 16)		Silicon Laboratories
 4C4576     (base 16)		China Mobile(Hangzhou) Information Technology Co.,Ltd.
 4C46D1     (base 16)		Guangzhou V-Solution Telecommunication Technology Co.,Ltd.
+4C48D4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 4C48DA     (base 16)		Beijing Autelan Technology Co.,Ltd
 4C4929     (base 16)		TCL King Electrical Appliances(Huizhou)Co.,Ltd
 4C494F     (base 16)		zte corporation
@@ -21138,6 +21185,7 @@
 4C63AD     (base 16)		Huawei Device Co., Ltd.
 4C63EB     (base 16)		Application Solutions (Electronics and Vision) Ltd
 4C6460     (base 16)		ITEL MOBILE LIMITED
+4C64C9     (base 16)		Huawei Device Co., Ltd.
 4C64D9     (base 16)		Guangdong Leawin Group Co., Ltd
 4C65A8     (base 16)		IEEE Registration Authority
 4C6641     (base 16)		SAMSUNG ELECTRO-MECHANICS(THAILAND)
@@ -21237,6 +21285,7 @@
 4CA3A7     (base 16)		TECNO MOBILE LIMITED
 4CA515     (base 16)		Baikal Electronics JSC
 4CA56D     (base 16)		Samsung Electronics Co.,Ltd
+4CA637     (base 16)		Hisense Home Appliances Group Co.,Ltd.Qingdao Branch
 4CA64D     (base 16)		Cisco Systems, Inc
 4CA74B     (base 16)		Alcatel Lucent
 4CA919     (base 16)		Tuya Smart Inc.
@@ -21257,6 +21306,7 @@
 4CAE31     (base 16)		ShengHai Electronics (Shenzhen) Ltd
 4CAEA3     (base 16)		Hewlett Packard Enterprise 
 4CAEEC     (base 16)		Guangzhou limee technology co.,LTD
+4CAF8E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 4CB008     (base 16)		Shenzhen Gwelltimes Technology Co.,Ltd
 4CB04A     (base 16)		Intel Corporate
 4CB087     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -21350,6 +21400,7 @@
 4CE176     (base 16)		Cisco Systems, Inc
 4CE19E     (base 16)		TECNO MOBILE LIMITED
 4CE1BB     (base 16)		Zhuhai HiFocus Technology Co., Ltd.
+4CE20C     (base 16)		New H3C Technologies Co., Ltd
 4CE20F     (base 16)		Xiaomi Communications Co Ltd
 4CE2F1     (base 16)		Udino srl
 4CE4B6     (base 16)		Motorola Mobility LLC, a Lenovo Company
@@ -21463,6 +21514,7 @@
 50236D     (base 16)		Nintendo Co.,Ltd
 5023A2     (base 16)		Apple, Inc.
 50252B     (base 16)		Nethra Imaging Incorporated
+5025FE     (base 16)		Huawei Device Co., Ltd.
 502690     (base 16)		FUJITSU LIMITED
 5026D2     (base 16)		AVIRE Trading Limited
 5026EF     (base 16)		Murata Manufacturing Co., Ltd.
@@ -21566,6 +21618,7 @@
 505663     (base 16)		Texas Instruments
 5056A8     (base 16)		Jollyboys Ltd
 5056BF     (base 16)		Samsung Electronics Co.,Ltd
+505716     (base 16)		Mellanox Technologies, Inc.
 50578A     (base 16)		Apple, Inc.
 50579C     (base 16)		Seiko Epson Corporation
 5057A8     (base 16)		Cisco Systems, Inc
@@ -21825,6 +21878,7 @@
 50EE87     (base 16)		HPRO
 50EE9B     (base 16)		AltoBeam Inc.
 50EEB5     (base 16)		Texas Instruments
+50EEF8     (base 16)		Xiaomi Communications Co Ltd
 50F003     (base 16)		Open Stack, Inc.
 50F0D3     (base 16)		Samsung Electronics Co.,Ltd
 50F14A     (base 16)		Texas Instruments
@@ -21886,6 +21940,7 @@
 540BB6     (base 16)		Variscite LTD
 540DF9     (base 16)		Huawei Device Co., Ltd.
 540E2D     (base 16)		vivo Mobile Communication Co., Ltd.
+540E30     (base 16)		Huawei Device Co., Ltd.
 540E58     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 540F2C     (base 16)		Arista Networks
 540F57     (base 16)		Silicon Laboratories
@@ -21913,6 +21968,7 @@
 5416A5     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 5419C8     (base 16)		vivo Mobile Communication Co., Ltd.
 541B5D     (base 16)		Techno-Innov
+541BE6     (base 16)		AltoBeam Inc.
 541D61     (base 16)		YEESTOR Microelectronics Co., Ltd
 541DFB     (base 16)		Freestyle Energy Ltd
 541E56     (base 16)		Juniper Networks
@@ -21981,6 +22037,7 @@
 543E64     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 5440AD     (base 16)		Samsung Electronics Co.,Ltd
 544249     (base 16)		Sony Corporation
+544387     (base 16)		Huawei Device Co., Ltd.
 5443B2     (base 16)		Espressif Inc.
 544408     (base 16)		Nokia Corporation
 54443B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -22178,6 +22235,7 @@
 54C078     (base 16)		Infinix mobility limited
 54C1D3     (base 16)		Guangzhou TR Intelligent Manufacturing Technology Co., Ltd
 54C250     (base 16)		Iskratel d.o.o.
+54C27D     (base 16)		Shenzhen Skyworth Digital  Technology  CO., Ltd
 54C33E     (base 16)		Ciena Corporation
 54C415     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 54C45B     (base 16)		Arcadyan Corporation
@@ -22241,6 +22299,7 @@
 54E7D5     (base 16)		Sun Cupid Technology (HK) LTD
 54EAA8     (base 16)		Apple, Inc.
 54EAE1     (base 16)		Honor Device Co., Ltd.
+54EB06     (base 16)		TP-Link Systems Inc.
 54EBE9     (base 16)		Apple, Inc.
 54EC2F     (base 16)		Ruckus Wireless
 54ECB0     (base 16)		Sercomm France Sarl
@@ -22319,6 +22378,7 @@
 581F19     (base 16)		EMH Metering GmbH & Co. KG
 581F28     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 581F67     (base 16)		Open-m technology limited
+581F8E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 581FAA     (base 16)		Apple, Inc.
 581FEF     (base 16)		Tuttnaer LTD
 582059     (base 16)		Xiaomi Communications Co Ltd
@@ -22362,6 +22422,7 @@
 583653     (base 16)		Apple, Inc.
 5836DE     (base 16)		HZC Skyverse(Chongqing)Microelectronics Co., Ltd
 583879     (base 16)		RICOH COMPANY, LTD.
+5838DC     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 583BC2     (base 16)		Silicon Laboratories
 583BD9     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 583CC6     (base 16)		Omneality Ltd.
@@ -22395,6 +22456,7 @@
 5850ED     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 5851A3     (base 16)		Apple, Inc.
 58528A     (base 16)		Mitsubishi Electric Corporation
+585327     (base 16)		Edgecore Americas Networking Corporation
 5853C0     (base 16)		Beijing Guang Runtong Technology Development Company co.,Ltd
 585595     (base 16)		Apple, Inc.
 5855CA     (base 16)		Apple, Inc.
@@ -22513,6 +22575,7 @@
 589B4A     (base 16)		DWnet Technologies(Suzhou) Corporation
 589BF7     (base 16)		Hefei Radio Communication Technology Co., Ltd 
 589CFC     (base 16)		FreeBSD Foundation
+589D44     (base 16)		Raycon
 589EC6     (base 16)		Gigaset Technologies GmbH
 58A023     (base 16)		Intel Corporate
 58A0CB     (base 16)		TrackNet, Inc
@@ -22520,6 +22583,7 @@
 58A2B5     (base 16)		LG Electronics (Mobile Communications)
 58A2E1     (base 16)		Mellanox Technologies, Inc.
 58A48E     (base 16)		PixArt Imaging Inc.
+58A505     (base 16)		MeLE Technologies(Shenzhen)Co.,Ltd.
 58A639     (base 16)		Samsung Electronics Co.,Ltd
 58A748     (base 16)		Lytx
 58A76F     (base 16)		iD corporation
@@ -22798,6 +22862,7 @@
 5C56A4     (base 16)		Wanan Hongsheng Electronic Co.Ltd
 5C56ED     (base 16)		3pleplay Electronics Private Limited
 5C571A     (base 16)		Commscope
+5C579B     (base 16)		Cisco Meraki
 5C579E     (base 16)		Chiun Mai Communication System, Inc
 5C57C8     (base 16)		Nokia Corporation
 5C5819     (base 16)		Jingsheng Technology Co., Ltd.
@@ -22840,6 +22905,7 @@
 5C6B32     (base 16)		Texas Instruments
 5C6B4F     (base 16)		Hello Inc.
 5C6BD7     (base 16)		Foshan VIOMI Electric Appliance Technology Co. Ltd.
+5C6CBB     (base 16)		IEEE Registration Authority
 5C6D20     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 5C6F4F     (base 16)		S.A. SISTEL
 5C6F69     (base 16)		Broadcom Limited
@@ -23025,6 +23091,7 @@
 5CDC49     (base 16)		Samsung Electronics Co.,Ltd
 5CDC96     (base 16)		Arcadyan Corporation
 5CDD70     (base 16)		Hangzhou H3C Technologies Co., Limited
+5CDDCB     (base 16)		Silicon Laboratories
 5CDE34     (base 16)		SHENZHEN MERCURY COMMUNICATION TECHNOLOGIES CO.,LTD.
 5CDF89     (base 16)		Ruckus Wireless
 5CDFB8     (base 16)		Shenzhen Unionmemory Information System Limited
@@ -23334,6 +23401,7 @@
 608CE6     (base 16)		Commscope
 608D17     (base 16)		Sentrus Government Systems Division, Inc
 608D26     (base 16)		Arcadyan Corporation
+608D28     (base 16)		Motorola Mobility LLC, a Lenovo Company
 608E08     (base 16)		Samsung Electronics Co.,Ltd
 608F5C     (base 16)		Samsung Electronics Co.,Ltd
 608FA4     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
@@ -23619,6 +23687,7 @@
 642DB7     (base 16)		SEUNGIL ELECTRONICS
 642E41     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 642F1C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+642F4F     (base 16)		Microsoft Corporation
 642FC7     (base 16)		New H3C Technologies Co., Ltd
 643135     (base 16)		Apple, Inc.
 643136     (base 16)		Mellanox Technologies, Inc.
@@ -24166,6 +24235,7 @@
 687627     (base 16)		Zhuhai Dingzhi Electronic Technology Co., Ltd
 68764F     (base 16)		Sony Corporation
 687724     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
+687746     (base 16)		HANSHOW TECHNOLOGY CO.,LTD.
 6877DA     (base 16)		zte corporation
 687848     (base 16)		WESTUNITIS CO., LTD.
 68784C     (base 16)		Nortel Networks
@@ -24320,6 +24390,7 @@
 68D482     (base 16)		SHENZHEN GONGJIN ELECTRONICS CO.,LT
 68D48B     (base 16)		Hailo Technologies Ltd.
 68D6ED     (base 16)		GooWi Wireless Technology Co., Limited
+68D770     (base 16)		IoTronix Technologies Sdn. Bhd.
 68D79A     (base 16)		Ubiquiti Inc
 68D925     (base 16)		ProSys Development Services
 68D927     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -24614,6 +24685,7 @@
 6C78C1     (base 16)		Juniper Networks
 6C79B8     (base 16)		Texas Instruments
 6C7A63     (base 16)		Arista Networks
+6C7CFD     (base 16)		eero inc.
 6C7DB7     (base 16)		Cisco Meraki
 6C7E67     (base 16)		Apple, Inc.
 6C7F0C     (base 16)		Cisco Meraki
@@ -24757,6 +24829,7 @@
 6CD1E5     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 6CD2BA     (base 16)		zte corporation
 6CD3EE     (base 16)		ZIMI CORPORATION
+6CD441     (base 16)		Tech4home, Lda
 6CD552     (base 16)		SHENZHEN BILIAN ELECTRONIC CO.，LTD
 6CD630     (base 16)		Rootous System Co.,Ltd
 6CD63F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -24929,6 +25002,7 @@
 703ACB     (base 16)		Google, Inc.
 703AD8     (base 16)		Shenzhen Afoundry Electronic Co., Ltd
 703C03     (base 16)		RadiAnt Co.,Ltd
+703C07     (base 16)		Dongguan Huayin Electronic Technology Co., Ltd.
 703C39     (base 16)		SEAWING Kft
 703C69     (base 16)		Apple, Inc.
 703D15     (base 16)		Hangzhou H3C Technologies Co., Limited
@@ -25060,6 +25134,7 @@
 707E43     (base 16)		Commscope
 707EDA     (base 16)		GSD VIET NAM TECHNOLOGY COMPANY LIMITED
 707EDE     (base 16)		NASTEC LTD.
+707F7D     (base 16)		Infinix mobility limited
 707FF2     (base 16)		Telechips, Inc.
 708105     (base 16)		Cisco Systems, Inc
 708185     (base 16)		New H3C Technologies Co., Ltd
@@ -25170,6 +25245,7 @@
 70BC48     (base 16)		Cisco Systems, Inc
 70BD96     (base 16)		Cisco Systems, Inc
 70BDD2     (base 16)		Adva Network Security GmbH
+70BE8E     (base 16)		Huawei Device Co., Ltd.
 70BF3E     (base 16)		Charles River Laboratories
 70BF92     (base 16)		GN Audio A/S
 70C288     (base 16)		Intel Corporate
@@ -25381,6 +25457,7 @@
 743E2B     (base 16)		Ruckus Wireless
 743E39     (base 16)		YUSUR Technology Co., Ltd.
 743ECB     (base 16)		Gentrice tech
+743EEA     (base 16)		zte corporation
 743F8E     (base 16)		Apple, Inc.
 743FC2     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 7440BB     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
@@ -25392,6 +25469,7 @@
 74452D     (base 16)		Huawei Device Co., Ltd.
 74458A     (base 16)		Samsung Electronics Co.,Ltd
 7445CE     (base 16)		CRESYN
+74460D     (base 16)		Hewlett Packard Enterprise
 744687     (base 16)		Kingsignal Technology Co., Ltd.
 7446A0     (base 16)		Hewlett Packard
 7446B3     (base 16)		Texas Instruments
@@ -25521,6 +25599,7 @@
 748B23     (base 16)		Samsung Electronics Co.,Ltd
 748B29     (base 16)		Micobiomed
 748B34     (base 16)		Shanghai Smart System Technology Co., Ltd
+748B7F     (base 16)		Skullcandy
 748D08     (base 16)		Apple, Inc.
 748DAA     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 748E08     (base 16)		Bestek Corp.
@@ -25669,6 +25748,7 @@
 74DDCB     (base 16)		China Leadshine Technology Co.,Ltd
 74DDF0     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 74DE2B     (base 16)		Liteon Technology Corporation
+74DFB9     (base 16)		Cisco Systems, Inc
 74DFBF     (base 16)		Liteon Technology Corporation
 74E06E     (base 16)		Ergophone GmbH
 74E147     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -25955,6 +26035,7 @@
 786A89     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 786BA5     (base 16)		Changchun Jetty Automotive Technology Co., LTD
 786C1C     (base 16)		Apple, Inc.
+786C77     (base 16)		Arista Networks
 786C84     (base 16)		Amazon Technologies Inc.
 786CAB     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 786D94     (base 16)		Palo Alto Networks
@@ -26038,6 +26119,7 @@
 789ED0     (base 16)		Samsung Electronics Co.,Ltd
 789F38     (base 16)		Shenzhen Feasycom Co., Ltd
 789F4C     (base 16)		HOERBIGER Elektronik GmbH
+789F5B     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 789F6A     (base 16)		Ruckus Wireless
 789F70     (base 16)		Apple, Inc.
 789F87     (base 16)		Siemens AG I IA PP PRM
@@ -26168,6 +26250,7 @@
 78DDD9     (base 16)		Guangzhou Shiyuan Electronics Co., Ltd. 
 78DEE4     (base 16)		Texas Instruments
 78DF72     (base 16)		Shanghai Imilab Technology Co.Ltd
+78E04D     (base 16)		Sony Interactive Entertainment Inc.
 78E0C5     (base 16)		Samsung Electronics Co.,Ltd
 78E103     (base 16)		Amazon Technologies Inc.
 78E167     (base 16)		Launch Tech Co., Ltd.
@@ -26438,6 +26521,7 @@
 7C7D3D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 7C7D41     (base 16)		Jinmuyu Electronics Co., Ltd.
 7C7EF9     (base 16)		eero inc.
+7C81AA     (base 16)		Shenzhen Enrigin Technology Co. ,Ltd.
 7C822D     (base 16)		Nortec
 7C8274     (base 16)		Shenzhen Hikeen Technology CO.,LTD
 7C8306     (base 16)		Glen Dimplex Nordic as
@@ -26736,6 +26820,7 @@
 802395     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
 80248F     (base 16)		Cisco Systems, Inc
 802511     (base 16)		ITEL MOBILE LIMITED
+8025D2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 802689     (base 16)		D-Link International
 80276C     (base 16)		Cisco Systems, Inc
 80283C     (base 16)		Sonova AG
@@ -26865,6 +26950,7 @@
 806DDE     (base 16)		Beken Corporation
 806F1C     (base 16)		Huawei Device Co., Ltd.
 806FB0     (base 16)		Texas Instruments
+807039     (base 16)		Huawei Device Co., Ltd.
 80711F     (base 16)		Juniper Networks
 80717A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 807215     (base 16)		SKY UK LIMITED
@@ -27102,6 +27188,7 @@
 80FBF1     (base 16)		Freescale Semiconductor (China) Ltd.
 80FD7A     (base 16)		BLU Products Inc
 80FD7B     (base 16)		BLU Products Inc
+80FF60     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 80FFA8     (base 16)		UNIDIS
 84002D     (base 16)		PEGATRON CORPORATION
 840055     (base 16)		VusionGroup
@@ -27213,6 +27300,7 @@
 843E92     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 843F4E     (base 16)		Tri-Tech Manufacturing, Inc.
 844076     (base 16)		Drivenets
+84413C     (base 16)		New H3C Technologies Co., Ltd
 844167     (base 16)		Apple, Inc.
 844464     (base 16)		ServerU Inc
 8444AF     (base 16)		Zhejiang Tmall Technology Co., Ltd.
@@ -27270,6 +27358,7 @@
 846A66     (base 16)		Sumitomo Kizai  Co.,Ltd.
 846AED     (base 16)		Wireless Tsukamoto.,co.LTD
 846B48     (base 16)		ShenZhen EepuLink Co., Ltd.
+846E2F     (base 16)		OHSUNG
 846EB1     (base 16)		Park Assist LLC
 846EBC     (base 16)		Nokia Solutions and Networks India Private Limited
 846FCE     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
@@ -27417,11 +27506,13 @@
 84BB26     (base 16)		Texas Instruments
 84BB69     (base 16)		Commscope
 84BE52     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+84BE80     (base 16)		UNIONMAN TECHNOLOGY CO.,LTD
 84BE8B     (base 16)		Chengdu Geeker Technology Co., Ltd.
 84C065     (base 16)		Nintendo Co.,Ltd
 84C0EF     (base 16)		Samsung Electronics Co.,Ltd
 84C1C1     (base 16)		Juniper Networks
 84C2E4     (base 16)		Jiangsu Qinheng Co., Ltd.
+84C300     (base 16)		Shenzhen SDMC Technology CP,.LTD
 84C3E8     (base 16)		Vaillant GmbH
 84C5A6     (base 16)		Intel Corporate
 84C665     (base 16)		Taicang T&W Electronics
@@ -27506,6 +27597,7 @@
 84EE7F     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 84EEE4     (base 16)		Samsung Electronics Co.,Ltd
 84EF18     (base 16)		Intel Corporate
+84F03B     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 84F117     (base 16)		Newseason
 84F129     (base 16)		Metrascale Inc.
 84F147     (base 16)		Cisco Systems, Inc
@@ -27681,6 +27773,7 @@
 88541F     (base 16)		Google, Inc.
 88546B     (base 16)		Texas Instruments
 88548E     (base 16)		vivo Mobile Communication Co., Ltd.
+8854E0     (base 16)		Xiaomi Communications Co Ltd
 8856A6     (base 16)		Espressif Inc.
 88571D     (base 16)		Seongji Industry Company
 885721     (base 16)		Espressif Inc.
@@ -27738,6 +27831,7 @@
 8871E5     (base 16)		Amazon Technologies Inc.
 887384     (base 16)		Toshiba
 887398     (base 16)		K2E Tekpoint
+887460     (base 16)		Huawei Device Co., Ltd.
 887477     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 887556     (base 16)		Cisco Systems, Inc
 887598     (base 16)		Samsung Electronics Co.,Ltd
@@ -27852,7 +27946,9 @@
 88B7EB     (base 16)		Apple, Inc.
 88B863     (base 16)		HISENSE VISUAL TECHNOLOGY CO.,LTD
 88B86F     (base 16)		Infinix mobility limited
+88B899     (base 16)		Huawei Device Co., Ltd.
 88B8D0     (base 16)		Dongguan Koppo Electronic Co.,Ltd
+88B8F7     (base 16)		NVIDIA Corporation
 88B945     (base 16)		Apple, Inc.
 88B951     (base 16)		Xiaomi Communications Co Ltd
 88B9B8     (base 16)		NXP Semiconductors Taiwan Ltd.
@@ -27972,6 +28068,7 @@
 8C04BA     (base 16)		Dell Inc.
 8C04FF     (base 16)		Vantiva USA LLC
 8C0528     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
+8C054D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 8C0551     (base 16)		Koubachi AG
 8C0572     (base 16)		Huawei Device Co., Ltd.
 8C06CB     (base 16)		Toradex AG
@@ -28255,6 +28352,7 @@
 8C9A8F     (base 16)		Sagemcom Broadband SAS
 8C9B2D     (base 16)		PLANTRONICS, INC.
 8C9F3B     (base 16)		Qingdao Hisense Communications Co.,Ltd.
+8CA02C     (base 16)		Arcadyan Corporation
 8CA048     (base 16)		Beijing NeTopChip Technology Co.,LTD
 8CA229     (base 16)		Huawei Device Co., Ltd.
 8CA2F5     (base 16)		Huawei Device Co., Ltd.
@@ -28461,6 +28559,7 @@
 901A4F     (base 16)		EM Microelectronic
 901ACA     (base 16)		Commscope
 901B0E     (base 16)		Fujitsu Technology Solutions GmbH
+901C23     (base 16)		Huawei Device Co., Ltd.
 901C9E     (base 16)		Alcatel-Lucent Enterprise
 901D27     (base 16)		zte corporation
 901DFF     (base 16)		ZOWEE TECHNOLOGY(HEYUAN)Co.,Ltd
@@ -28749,11 +28848,13 @@
 90B8E0     (base 16)		SHENZHEN YANRAY TECHNOLOGY CO.,LTD
 90B931     (base 16)		Apple, Inc.
 90B942     (base 16)		zte corporation
+90B970     (base 16)		Shenzhen V-Link Technology CO., LTD.
 90B97D     (base 16)		Johnson Outdoors Marine Electronics d/b/a Minnkota
 90B9F9     (base 16)		Motorola Mobility LLC, a Lenovo Company
 90BA09     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 90BDE6     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 90BFD9     (base 16)		Smart Innovation LLC
+90C046     (base 16)		Hon Hai Precision Industry Co., Ltd.
 90C115     (base 16)		Sony Corporation
 90C119     (base 16)		Nokia
 90C1C6     (base 16)		Apple, Inc.
@@ -29159,6 +29260,7 @@
 94B216     (base 16)		Silicon Laboratories
 94B271     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 94B2CC     (base 16)		PIONEER CORPORATION
+94B2EC     (base 16)		NVIDIA Corporation
 94B34F     (base 16)		Ruckus Wireless
 94B3F7     (base 16)		Hui Zhou Gaoshengda Technology Co.,LTD
 94B40F     (base 16)		Hewlett Packard Enterprise
@@ -29534,6 +29636,7 @@
 98818A     (base 16)		Huawei Device Co., Ltd.
 988217     (base 16)		Disruptive Ltd
 988389     (base 16)		Samsung Electronics Co.,Ltd
+9884C1     (base 16)		New H3C Technologies Co., Ltd
 9884E3     (base 16)		Texas Instruments
 98865D     (base 16)		Nokia Shanghai Bell Co., Ltd.
 98868B     (base 16)		Juniper Networks
@@ -29624,6 +29727,7 @@
 98BE94     (base 16)		IBM
 98BEDC     (base 16)		Honor Device Co., Ltd.
 98BFF4     (base 16)		MARKIN co., Ltd.
+98C063     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 98C08A     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 98C0EB     (base 16)		Global Regency Ltd
 98C377     (base 16)		Espressif Inc.
@@ -30117,6 +30221,7 @@
 9CDFB3     (base 16)		NXP Semiconductor (Tianjin) LTD.
 9CE041     (base 16)		Nokia
 9CE063     (base 16)		Samsung Electronics Co.,Ltd
+9CE087     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 9CE10E     (base 16)		NCTech Ltd
 9CE176     (base 16)		Cisco Systems, Inc
 9CE1D6     (base 16)		Junger Audio-Studiotechnik GmbH
@@ -30362,6 +30467,7 @@ A0722C     (base 16)		HUMAX Co., Ltd.
 A072E4     (base 16)		NJ SYSTEM CO.,LTD
 A07332     (base 16)		Cashmaster International Limited
 A073FC     (base 16)		Rancore Technologies Private Limited
+A07566     (base 16)		Cirrus Logic International Semiconductor Ltd
 A07591     (base 16)		Samsung Electronics Co.,Ltd
 A075EA     (base 16)		BoxLock, Inc.
 A0764E     (base 16)		Espressif Inc.
@@ -30371,6 +30477,7 @@ A0779E     (base 16)		Chipsea Technologies (Shenzhen) Corp.
 A07817     (base 16)		Apple, Inc.
 A0782D     (base 16)		Apple, Inc.
 A078BA     (base 16)		Pantech Co., Ltd.
+A07CE4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 A07D42     (base 16)		COMPAL INFORMATION (KUNSHAN) CO., LTD. 
 A07D9C     (base 16)		Samsung Electronics Co.,Ltd
 A07E16     (base 16)		EM Microelectronic
@@ -30501,6 +30608,7 @@ A0C4A5     (base 16)		SYGN HOUSE INC.
 A0C562     (base 16)		Commscope
 A0C589     (base 16)		Intel Corporate
 A0C5F2     (base 16)		IEEE Registration Authority
+A0C68F     (base 16)		Extreme Networks, Inc.
 A0C6A5     (base 16)		Lierda Science & Technology Group Co., Ltd
 A0C6EC     (base 16)		ShenZhen ANYK Technology Co.,LTD
 A0C773     (base 16)		Chipsea Technologies (Shenzhen) Corp.
@@ -30605,6 +30713,7 @@ A401DE     (base 16)		SERCOMM PHILIPPINES INC
 A402B7     (base 16)		Amazon Technologies Inc.
 A402B9     (base 16)		Intel Corporate
 A40450     (base 16)		nFore Technology Co., Ltd.
+A4053E     (base 16)		BSH Electrodomésticos España, S.A.
 A4056E     (base 16)		Tiinlab Corporation
 A4059E     (base 16)		STA Infinity LLP
 A405D6     (base 16)		Commscope
@@ -30802,6 +30911,7 @@ A479E4     (base 16)		KLINFO Corp
 A47A72     (base 16)		Arista Networks
 A47AA4     (base 16)		Commscope
 A47ACF     (base 16)		VIBICOM COMMUNICATIONS INC.
+A47AEB     (base 16)		Huawei Device Co., Ltd.
 A47B1A     (base 16)		Huawei Device Co., Ltd.
 A47B2C     (base 16)		Nokia
 A47B52     (base 16)		JoulWatt Technology Co., Ltd
@@ -30943,6 +31053,7 @@ A4C7F6     (base 16)		Extreme Networks, Inc.
 A4C939     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 A4CAA0     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 A4CB8F     (base 16)		Espressif Inc.
+A4CBF6     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 A4CC32     (base 16)		Inficomm Co., Ltd
 A4CC37     (base 16)		Silicon Laboratories
 A4CCB3     (base 16)		Xiaomi Communications Co Ltd
@@ -30987,6 +31098,7 @@ A4DD58     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 A4DE26     (base 16)		Sumitomo Electric Industries, Ltd
 A4DE50     (base 16)		Total Walther GmbH
 A4DEC9     (base 16)		QLove Mobile Intelligence Information Technology (W.H.) Co. Ltd.
+A4E041     (base 16)		Ruckus Wireless
 A4E0E6     (base 16)		FILIZOLA S.A. PESAGEM E AUTOMACAO
 A4E11A     (base 16)		Juniper Networks
 A4E287     (base 16)		Xiaomi Communications Co Ltd
@@ -31040,6 +31152,7 @@ A4FC14     (base 16)		Apple, Inc.
 A4FC77     (base 16)		Mega Well Limited
 A4FCA1     (base 16)		Nokia Solutions and Networks GmbH & Co. KG
 A4FCCE     (base 16)		Security Expert Ltd.
+A4FCE7     (base 16)		Huawei Device Co., Ltd.
 A4FF95     (base 16)		Nokia
 A4FF9F     (base 16)		Xiaomi Communications Co Ltd
 A800E3     (base 16)		Starkey Labs Inc.
@@ -31250,6 +31363,7 @@ A881FE     (base 16)		Luxul Tech Co., Ltd
 A88200     (base 16)		Hisense Electric Co.,Ltd
 A8827F     (base 16)		CIBN Oriental Network(Beijing) CO.,Ltd
 A885D7     (base 16)		Sangfor Technologies Inc.
+A88646     (base 16)		AltoBeam Inc.
 A886DD     (base 16)		Apple, Inc.
 A88792     (base 16)		Broadband Antenna Tracking Systems
 A887B3     (base 16)		Samsung Electronics Co.,Ltd
@@ -31309,6 +31423,7 @@ A8A668     (base 16)		zte corporation
 A8A795     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 A8A913     (base 16)		GN Hearing A/S
 A8AA7C     (base 16)		Huawei Device Co., Ltd.
+A8AB18     (base 16)		Tuya Smart Inc.
 A8ABB5     (base 16)		Apple, Inc.
 A8AD3D     (base 16)		Alcatel-Lucent Shanghai Bell Co., Ltd
 A8B028     (base 16)		CubePilot Pty Ltd
@@ -31462,6 +31577,7 @@ AC0A61     (base 16)		Labor S.r.L.
 AC0BFB     (base 16)		Espressif Inc.
 AC0D1B     (base 16)		LG Electronics (Mobile Communications)
 AC0DFE     (base 16)		Ekon GmbH - myGEKKO
+AC0EAB     (base 16)		Espressif Inc.
 AC1007     (base 16)		Arcadyan Corporation
 AC1065     (base 16)		KT Micro, Inc.
 AC11D3     (base 16)		Suzhou HOTEK  Video Technology Co. Ltd
@@ -31621,10 +31737,12 @@ AC620D     (base 16)		Jabil Circuit(Wuxi) Co.,Ltd
 AC62FF     (base 16)		Vantiva USA LLC
 AC63BE     (base 16)		Amazon Technologies Inc.
 AC6417     (base 16)		Siemens AG
+AC6460     (base 16)		Nokia Solutions and Networks India Private Limited
 AC6462     (base 16)		zte corporation
 AC6490     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 AC64CF     (base 16)		FN-LINK TECHNOLOGY LIMITED
 AC64DD     (base 16)		IEEE Registration Authority
+AC66B3     (base 16)		BUFFALO.INC
 AC6706     (base 16)		Ruckus Wireless
 AC675D     (base 16)		Intel Corporate
 AC676F     (base 16)		Electrocompaniet A.S.
@@ -31693,6 +31811,7 @@ AC8995     (base 16)		AzureWave Technology Inc.
 AC89D2     (base 16)		Ciena Corporation
 AC8AC7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 AC8ACD     (base 16)		ROGER D.Wensker, G.Wensker sp.j.
+AC8B32     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 AC8B6A     (base 16)		China Mobile IOT Company Limited
 AC8B9C     (base 16)		Primera Technology, Inc.
 AC8BA9     (base 16)		Ubiquiti Inc
@@ -31723,6 +31842,7 @@ AC9A3F     (base 16)		Texas Instruments
 AC9A96     (base 16)		Maxlinear, Inc
 AC9B0A     (base 16)		Sony Corporation
 AC9B84     (base 16)		Smak Tecnologia e Automacao
+AC9BBC     (base 16)		Dongguan Edifier Esports Technology Co.,Ltd.
 AC9CE4     (base 16)		Alcatel-Lucent Shanghai Bell Co., Ltd
 AC9E17     (base 16)		ASUSTek COMPUTER INC.
 AC9FC3     (base 16)		Ring LLC
@@ -31915,6 +32035,7 @@ B00B22     (base 16)		Huawei Device Co., Ltd.
 B00BE2     (base 16)		Xiaomi Communications Co Ltd
 B00C9D     (base 16)		Quectel Wireless Solutions Co.,Ltd.
 B00CD1     (base 16)		Hewlett Packard
+B00DA8     (base 16)		Sagemcom Broadband SAS
 B01041     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 B0104B     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 B010A0     (base 16)		Texas Instruments
@@ -32086,6 +32207,7 @@ B07D62     (base 16)		Dipl.-Ing. H. Horstmann GmbH
 B07D64     (base 16)		Intel Corporate
 B07E11     (base 16)		Texas Instruments
 B07E70     (base 16)		Zadara Storage Ltd.
+B07EF4     (base 16)		Hangzhou HikAuto Technology Co., Ltd.
 B07FB9     (base 16)		NETGEAR
 B0808C     (base 16)		Laser Light Engines
 B08101     (base 16)		Honor Device Co., Ltd.
@@ -32233,6 +32355,7 @@ B0D1D6     (base 16)		Nokia Shanghai Bell Co., Ltd.
 B0D278     (base 16)		Texas Instruments
 B0D2F5     (base 16)		Vello Systems, Inc.
 B0D41F     (base 16)		MOBITITECABSOLUT S.A.
+B0D4E6     (base 16)		TP-Link Systems Inc.
 B0D568     (base 16)		Shenzhen Cultraview Digital Technology Co., Ltd
 B0D576     (base 16)		Apple, Inc.
 B0D587     (base 16)		silex technology, Inc.
@@ -32418,13 +32541,16 @@ B43DB2     (base 16)		Degreane Horizon
 B43E3B     (base 16)		Viableware, Inc
 B440A4     (base 16)		Apple, Inc.
 B440DC     (base 16)		Samsung Electronics Co.,Ltd
+B44116     (base 16)		Espressif Inc.
 B44130     (base 16)		Jabil Circuit (Guangzhou) Ltd.
+B4416B     (base 16)		GX India Pvt Ltd
 B4417A     (base 16)		SHENZHEN GONGJIN ELECTRONICS CO.,LT
 B4430D     (base 16)		Broadlink Pty Ltd
 B44326     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 B44389     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 B44506     (base 16)		Dell Inc.
 B4466B     (base 16)		REALTIMEID AS
+B44735     (base 16)		Espressif Inc.
 B4475E     (base 16)		Avaya Inc
 B447F5     (base 16)		Earda Technologies co Ltd
 B44BD2     (base 16)		Apple, Inc.
@@ -32720,6 +32846,7 @@ B4FBE4     (base 16)		Ubiquiti Inc
 B4FBF9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 B4FC75     (base 16)		SEMA Electronics(HK) CO.,LTD
 B4FC7D     (base 16)		AVM Audiovisuelles Marketing und Computersysteme GmbH
+B4FE40     (base 16)		Guangzhou Haoyang Electronic Co., Ltd.
 B4FE8C     (base 16)		Centro Sicurezza Italia SpA
 B4FEB5     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 B4FF98     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -32768,6 +32895,7 @@ B81E9E     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 B81EA4     (base 16)		Liteon Technology Corporation
 B81F3F     (base 16)		Espressif Inc.
 B81F5E     (base 16)		Apption Labs Limited
+B81FD6     (base 16)		Shenzhen Inovance Technology Co.,Ltd
 B8208E     (base 16)		Panasonic Connect Co., Ltd.
 B820E7     (base 16)		Guangzhou Horizontal Information & Network Integration Co. Ltd
 B8211C     (base 16)		Apple, Inc.
@@ -32794,6 +32922,7 @@ B82CA0     (base 16)		Resideo
 B82D28     (base 16)		AMPAK Technology,Inc.
 B82FCB     (base 16)		CMS Electracom
 B830A8     (base 16)		Road-Track Telematics Development
+B83184     (base 16)		Hewlett Packard Enterprise
 B831B5     (base 16)		Microsoft Corporation
 B83241     (base 16)		Wuhan Tianyu Information Industry Co., Ltd.
 B83250     (base 16)		Suzhou Comay Information Technology Co., LTD
@@ -33058,6 +33187,7 @@ B8CB29     (base 16)		Dell Inc.
 B8CB93     (base 16)		IC BOSS.COM TECH INC
 B8CC38     (base 16)		Shenzhen Yinwang Intelligent Technologies Co., Ltd.
 B8CC5F     (base 16)		Shenzhen iComm Semiconductor CO.,LTD
+B8CD2B     (base 16)		eero inc.
 B8CD58     (base 16)		Shenzhen SuperElectron Technology Co.,Ltd.
 B8CD93     (base 16)		Penetek, Inc
 B8CDA7     (base 16)		Maxeler Technologies Ltd.
@@ -33102,6 +33232,7 @@ B8DF6B     (base 16)		SpotCam Co., Ltd.
 B8DFD4     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 B8E28C     (base 16)		MOTOROLA SOLUTIONS MALAYSIA SDN. BHD.
 B8E3B1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+B8E3BF     (base 16)		zte corporation
 B8E3EE     (base 16)		Universal Electronics, Inc.
 B8E44A     (base 16)		Xconnect
 B8E589     (base 16)		Payter BV
@@ -33292,6 +33423,7 @@ BC458C     (base 16)		Shenzhen Topwise Communication Co.,Ltd
 BC4632     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 BC4699     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 BC4760     (base 16)		Samsung Electronics Co.,Ltd
+BC47D6     (base 16)		Sagemcom Broadband SAS
 BC49B2     (base 16)		SHENZHEN ALONG COMMUNICATION TECH CO., LTD
 BC4A56     (base 16)		Cisco Systems, Inc
 BC4B79     (base 16)		SensingTek
@@ -33408,6 +33540,7 @@ BC8D0E     (base 16)		Nokia
 BC8D1F     (base 16)		Cisco Systems, Inc
 BC8D2D     (base 16)		Fiberhome Telecommunication Technologies Co.,LTD
 BC8D7E     (base 16)		Silicon Laboratories
+BC901C     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 BC903A     (base 16)		Robert Bosch GmbH
 BC91B5     (base 16)		Infinix mobility limited
 BC926B     (base 16)		Apple, Inc.
@@ -34136,6 +34269,7 @@ C4524F     (base 16)		Apple, Inc.
 C45379     (base 16)		Micronview Limited Liability Company
 C45444     (base 16)		Quanta Computer Inc.
 C4550D     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+C45510     (base 16)		FRITZ! Technology GmbH
 C455A6     (base 16)		Cadac Holdings Ltd
 C455C2     (base 16)		Bach-Simpson
 C45600     (base 16)		Galleon Embedded Computing
@@ -34270,6 +34404,7 @@ C49894     (base 16)		IEEE Registration Authority
 C49A02     (base 16)		LG Electronics (Mobile Communications)
 C49A31     (base 16)		Zyxel Communications Corporation
 C49A89     (base 16)		Suzhou K-Hiragawa Electronic Technology Co.,Ltd
+C49A90     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 C49D08     (base 16)		Huawei Device Co., Ltd.
 C49DED     (base 16)		Microsoft Corporation
 C49E41     (base 16)		G24 Power Limited
@@ -34325,6 +34460,7 @@ C4BD6A     (base 16)		SKF GmbH
 C4BD8D     (base 16)		SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD
 C4BDE5     (base 16)		Intel Corporate
 C4BE84     (base 16)		Texas Instruments
+C4BEAF     (base 16)		Murata Manufacturing Co., Ltd.
 C4BED4     (base 16)		Avaya Inc
 C4BF60     (base 16)		TECNO MOBILE LIMITED
 C4C00A     (base 16)		Microsoft Corporation
@@ -34446,6 +34582,7 @@ C80258     (base 16)		ITW GSE ApS
 C8028F     (base 16)		Nova Electronics (Shanghai) Co., Ltd.
 C802A6     (base 16)		Beijing Newmine Technology
 C803F5     (base 16)		Ruckus Wireless
+C8040C     (base 16)		Extreme Networks, Inc.
 C8059E     (base 16)		Hefei Symboltek Co.,Ltd
 C805A4     (base 16)		Motorola(Wuhan) Mobility Technologies Communication Co.,Ltd
 C80718     (base 16)		TDSi
@@ -34511,6 +34648,7 @@ C82C2B     (base 16)		IEEE Registration Authority
 C82E18     (base 16)		Espressif Inc.
 C82E47     (base 16)		Suzhou SmartChip Semiconductor Co., LTD
 C82E94     (base 16)		Halfa Enterprise Co., Ltd.
+C82FA4     (base 16)		Lyntera Singapore Pte. Ltd.
 C83049     (base 16)		Huawei Device Co., Ltd.
 C83168     (base 16)		eZEX corporation
 C83232     (base 16)		Hunting Innova
@@ -34550,6 +34688,7 @@ C8478C     (base 16)		Beken Corporation
 C84805     (base 16)		Nintendo Co.,Ltd
 C848F5     (base 16)		MEDISON Xray Co., Ltd
 C84AA0     (base 16)		Sony Interactive Entertainment Inc.
+C84AF0     (base 16)		Mellanox Technologies, Inc.
 C84BD6     (base 16)		Dell Inc.
 C84C75     (base 16)		Cisco Systems, Inc
 C84C78     (base 16)		zte corporation
@@ -34589,6 +34728,7 @@ C86340     (base 16)		Cisco Meraki
 C863F1     (base 16)		Sony Interactive Entertainment Inc.
 C863FC     (base 16)		Commscope
 C864C7     (base 16)		zte corporation
+C86594     (base 16)		IP Yusupov Nargiz Nakibovich
 C8662C     (base 16)		Beijing Haitai Fangyuan High Technology Co,.Ltd.
 C8664B     (base 16)		Aperion Technologies LLC
 C8665D     (base 16)		Extreme Networks, Inc.
@@ -34661,6 +34801,7 @@ C8908A     (base 16)		Samsung Electronics Co.,Ltd
 C890A8     (base 16)		Bouffalo Lab (Nanjing) Co., Ltd.
 C890F7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 C89143     (base 16)		Nintendo Co.,Ltd
+C8919D     (base 16)		Huawei Device Co., Ltd.
 C891F9     (base 16)		Sagemcom Broadband SAS
 C89346     (base 16)		MXCHIP Company Limited
 C89383     (base 16)		Embedded Automation, Inc.
@@ -35250,6 +35391,7 @@ CCDC55     (base 16)		Dragonchip Limited
 CCDD28     (base 16)		ACCTON TECHNOLOGY CORPORATION
 CCDD58     (base 16)		Robert Bosch GmbH
 CCDEDE     (base 16)		Nokia
+CCDF02     (base 16)		Ruijie Networks Co.,LTD
 CCE0C3     (base 16)		EXTEN Technologies, Inc.
 CCE0DA     (base 16)		Baidu Online Network Technology (Beijing) Co., Ltd
 CCE17F     (base 16)		Juniper Networks
@@ -35575,6 +35717,7 @@ D0A9D3     (base 16)		EM Microelectronic
 D0AA5F     (base 16)		IEEE Registration Authority
 D0AB4A     (base 16)		Telink Micro LLC
 D0ABD5     (base 16)		Intel Corporate
+D0ABDD     (base 16)		ProMik GmbH
 D0AD08     (base 16)		HP Inc.
 D0AE05     (base 16)		Xiaomi Communications Co Ltd
 D0AEEC     (base 16)		Alpha Networks Inc.
@@ -35673,6 +35816,7 @@ D0E44A     (base 16)		Murata Manufacturing Co., Ltd.
 D0E48C     (base 16)		WITS Co., Ltd
 D0E54D     (base 16)		Commscope
 D0E581     (base 16)		Apple, Inc.
+D0E775     (base 16)		Huawei Device Co., Ltd.
 D0E782     (base 16)		AzureWave Technology Inc.
 D0E828     (base 16)		Radiant Industries Incorporated
 D0EA11     (base 16)		Routerboard.com
@@ -35813,6 +35957,7 @@ D43D67     (base 16)		Carma Industries Inc.
 D43D7E     (base 16)		Micro-Star Int'l Co, Ltd
 D43DF3     (base 16)		Zyxel Communications Corporation
 D43F32     (base 16)		eero inc.
+D43F38     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 D43FCB     (base 16)		Commscope
 D440CF     (base 16)		Apple, Inc.
 D440D0     (base 16)		OCOSMOS Co., LTD
@@ -35995,6 +36140,7 @@ D4996C     (base 16)		Juniper Networks
 D49A20     (base 16)		Apple, Inc.
 D49AA0     (base 16)		VNPT TECHNOLOGY
 D49AF6     (base 16)		AzureWave Technology Inc.
+D49B0C     (base 16)		Huawei Device Co., Ltd.
 D49B5C     (base 16)		Chongqing Miedu Technology Co., Ltd.
 D49B74     (base 16)		Kinetic Technologies
 D49C28     (base 16)		JayBird LLC
@@ -36103,6 +36249,7 @@ D4D853     (base 16)		Intel Corporate
 D4D892     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 D4D898     (base 16)		Korea CNO Tech Co., Ltd
 D4D919     (base 16)		GoPro
+D4D96A     (base 16)		Xiaomi Communications Co Ltd
 D4DA21     (base 16)		Beijing Xiaomi Mobile Software Co., Ltd
 D4DACD     (base 16)		SKY UK LIMITED
 D4DC09     (base 16)		Mist Systems, Inc.
@@ -36111,6 +36258,7 @@ D4DCCD     (base 16)		Apple, Inc.
 D4DD0B     (base 16)		WAVETEL TECHNOLOGY LIMITED
 D4DF57     (base 16)		Alpinion Medical Systems
 D4E053     (base 16)		Hewlett Packard Enterprise
+D4E071     (base 16)		Hewlett Packard Enterprise
 D4E08E     (base 16)		ValueHD Corporation
 D4E13C     (base 16)		Mellanox Technologies, Inc.
 D4E22F     (base 16)		Roku, Inc
@@ -36218,6 +36366,7 @@ D81C14     (base 16)		Compacta International, Ltd.
 D81C79     (base 16)		Apple, Inc.
 D81D13     (base 16)		Texas Instruments
 D81D72     (base 16)		Apple, Inc.
+D81EA8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 D81EDD     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 D81EDE     (base 16)		B&W Group Ltd
 D81F12     (base 16)		Tuya Smart Inc.
@@ -36228,6 +36377,7 @@ D8209F     (base 16)		Cubro Acronet GesmbH
 D820A2     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 D821DA     (base 16)		SERNET (SUZHOU) TECHNOLOGIES CORPORATION
 D822F4     (base 16)		Avnet Silica
+D82332     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 D823E0     (base 16)		SPEEDTECH CORP.
 D82477     (base 16)		Universal Electric Corporation
 D824BD     (base 16)		Cisco Systems, Inc
@@ -36330,6 +36480,7 @@ D85B22     (base 16)		Shenzhen Hohunet Technology Co., Ltd
 D85B27     (base 16)		WNC Corporation
 D85B2A     (base 16)		Samsung Electronics Co.,Ltd
 D85C11     (base 16)		Optiview USA
+D85CFE     (base 16)		Hewlett Packard Enterprise
 D85D4C     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 D85D84     (base 16)		CAx soft GmbH
 D85DE2     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
@@ -36340,6 +36491,7 @@ D85F77     (base 16)		Telink Semiconductor (Shanghai) Co., Ltd.
 D860B0     (base 16)		bioMérieux Italia S.p.A.
 D860B3     (base 16)		Guangdong Global Electronic Technology CO.，LTD
 D860C5     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
+D860E6     (base 16)		zte corporation
 D86162     (base 16)		WNC Corporation
 D86194     (base 16)		Objetivos y Sevicios de Valor Añadido
 D862CA     (base 16)		Cisco Systems, Inc
@@ -36567,6 +36719,7 @@ D8E374     (base 16)		Xiaomi Communications Co Ltd
 D8E3AE     (base 16)		CIRTEC MEDICAL SYSTEMS
 D8E56D     (base 16)		TCT mobile ltd
 D8E593     (base 16)		Apple, Inc.
+D8E6AB     (base 16)		eero inc.
 D8E72B     (base 16)		NETSCOUT SYSTEMS INC
 D8E72F     (base 16)		Chipsea Technologies (Shenzhen) Corp.
 D8E743     (base 16)		Wush, Inc
@@ -36574,6 +36727,7 @@ D8E844     (base 16)		zte corporation
 D8E952     (base 16)		KEOPSYS
 D8EB46     (base 16)		Google, Inc.
 D8EB97     (base 16)		TRENDnet, Inc.
+D8EBA7     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 D8EC5E     (base 16)		Belkin International Inc.
 D8ECE5     (base 16)		Zyxel Communications Corporation
 D8ED1C     (base 16)		Magna Technology SL
@@ -36878,6 +37032,7 @@ DCA956     (base 16)		GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD
 DCA971     (base 16)		Intel Corporate
 DCA989     (base 16)		MACANDC
 DCAA43     (base 16)		Shenzhen Terca Information Technology Co., Ltd.
+DCAB39     (base 16)		Cisco Systems, Inc
 DCAC6F     (base 16)		Everytale Inc
 DCAD9E     (base 16)		GreenPriz
 DCAE04     (base 16)		CELOXICA Ltd
@@ -36979,6 +37134,7 @@ DCE650     (base 16)		Extreme Networks, Inc.
 DCE71C     (base 16)		AUG Elektronik GmbH
 DCE838     (base 16)		CK Telecom (Shenzhen) Limited
 DCE994     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+DCEAD8     (base 16)		Cisco Systems, Inc
 DCEAE7     (base 16)		D-Link Corporation
 DCEB4D     (base 16)		Motorola (Wuhan) Mobility Technologies Communication Co., Ltd.
 DCEB53     (base 16)		Wuhan QianXiao Elecronic Technology CO.,LTD
@@ -37258,6 +37414,7 @@ E09806     (base 16)		Espressif Inc.
 E09861     (base 16)		Motorola Mobility LLC, a Lenovo Company
 E09971     (base 16)		Samsung Electronics Co.,Ltd
 E09B27     (base 16)		Ciena Corporation
+E09C05     (base 16)		Arista Networks
 E09C8D     (base 16)		Seakeeper, Inc.
 E09CE5     (base 16)		Shanghai Tricheer Technology Co.,Ltd.
 E09D13     (base 16)		Samsung Electronics Co.,Ltd
@@ -37321,6 +37478,7 @@ E0BAB4     (base 16)		Arrcus, Inc
 E0BB0C     (base 16)		Synertau LLC
 E0BB9E     (base 16)		Seiko Epson Corporation
 E0BC43     (base 16)		C2 Microsystems, Inc.
+E0BCC8     (base 16)		nFore Technology Co.,Ltd.
 E0BDA0     (base 16)		Apple, Inc.
 E0BE03     (base 16)		Lite-On Network Communication (Dongguan) Limited
 E0BF0B     (base 16)		Silicon Laboratories
@@ -37341,6 +37499,7 @@ E0C63C     (base 16)		Sichuan Tianyi Comheart Telecom Co.,LTD
 E0C6B3     (base 16)		MilDef AB
 E0C767     (base 16)		Apple, Inc.
 E0C79D     (base 16)		Texas Instruments
+E0C7DB     (base 16)		Espressif Systems (Singapore) Pte. Ltd
 E0C86A     (base 16)		SHENZHEN TW-SCIE Co., Ltd
 E0C922     (base 16)		Jireh Energy Tech., Ltd.
 E0C932     (base 16)		Intel Corporate
@@ -37392,6 +37551,7 @@ E0DB88     (base 16)		Open Standard Digital-IF Interface for SATCOM Systems
 E0DBD1     (base 16)		Vantiva USA LLC
 E0DCA0     (base 16)		Siemens Industrial Automation Products Ltd., Chengdu
 E0DCFF     (base 16)		Xiaomi Communications Co Ltd
+E0DD4B     (base 16)		Microsoft Corporation
 E0DDC0     (base 16)		vivo Mobile Communication Co., Ltd.
 E0DEF2     (base 16)		Texas Instruments
 E0DF13     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
@@ -37482,7 +37642,9 @@ E41F13     (base 16)		IBM Corp
 E41F7B     (base 16)		Cisco Systems, Inc
 E41FD5     (base 16)		Intel Corporate
 E41FE9     (base 16)		Dunkermotoren GmbH
+E4200B     (base 16)		Polystack Technologies Private Limited
 E42150     (base 16)		Shanghai Chint low voltage electrical technology Co.,Ltd.
+E42224     (base 16)		Motorola Mobility LLC, a Lenovo Company
 E422A5     (base 16)		PLANTRONICS, INC.
 E4233C     (base 16)		Juniper Networks
 E42354     (base 16)		SHENZHEN FUZHI SOFTWARE TECHNOLOGY CO.,LTD
@@ -37594,6 +37756,7 @@ E4604D     (base 16)		zte corporation
 E46059     (base 16)		Pingtek Co., Ltd.
 E461F4     (base 16)		shenzhen worldelite electronics co., LTD
 E46251     (base 16)		HAO CHENG GROUP LIMITED
+E4629B     (base 16)		HUMAX NETWORKS
 E462C4     (base 16)		Cisco Systems, Inc
 E463FE     (base 16)		FUJIAN STAR-NET COMMUNICATION CO.,LTD
 E46447     (base 16)		EM Microelectronic
@@ -37748,6 +37911,7 @@ E4C0CC     (base 16)		China Mobile Group Device Co.,Ltd.
 E4C0E2     (base 16)		Sagemcom Broadband SAS
 E4C0FE     (base 16)		Apple, Inc.
 E4C146     (base 16)		Objetivos y Servicios de Valor A
+E4C1D8     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 E4C1F1     (base 16)		SHENZHEN SPOTMAU INFORMATION TECHNOLIGY CO., Ltd  
 E4C218     (base 16)		Silicon Laboratories
 E4C2D1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -37782,8 +37946,10 @@ E4D53D     (base 16)		Hon Hai Precision Ind. Co.,Ltd.
 E4D58B     (base 16)		Hangzhou Hikvision Digital Technology Co.,Ltd.
 E4D71D     (base 16)		Oraya Therapeutics
 E4DADF     (base 16)		Taicang T&W Electronics
+E4DB52     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 E4DB6D     (base 16)		Beijing Xiaomi Electronics Co., Ltd.
 E4DBAE     (base 16)		Extreme Networks, Inc.
+E4DC16     (base 16)		EM Microelectronic
 E4DC43     (base 16)		Huawei Device Co., Ltd.
 E4DC5F     (base 16)		Cofractal, Inc.
 E4DCCC     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -37996,6 +38162,7 @@ E8617E     (base 16)		Liteon Technology Corporation
 E86183     (base 16)		Black Diamond Advanced Technology, LLC
 E861BE     (base 16)		Melec Inc.
 E862BE     (base 16)		Intel Corporate
+E86301     (base 16)		SHEN ZHEN TENDA TECHNOLOGY CO.,LTD
 E86538     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 E86549     (base 16)		Cisco Systems, Inc
 E8655F     (base 16)		Dell Inc.
@@ -38246,6 +38413,7 @@ E8EECC     (base 16)		Fantasia Trading LLC
 E8EF05     (base 16)		MIND TECH INTERNATIONAL LIMITED
 E8EF22     (base 16)		Siemens Numerical Control Ltd., Nanjing
 E8EF89     (base 16)		OPMEX Tech.
+E8F043     (base 16)		COOSEA GROUP (HK) COMPANY LIMITED
 E8F085     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 E8F094     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 E8F0A4     (base 16)		Antonios A. Chariton
@@ -38270,6 +38438,7 @@ E8F9D4     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 E8FA23     (base 16)		Huawei Device Co., Ltd.
 E8FAF7     (base 16)		Guangdong Uniteddata Holding Group Co., Ltd.
 E8FB1C     (base 16)		AzureWave Technology Inc.
+E8FB99     (base 16)		Espressif Inc.
 E8FBE9     (base 16)		Apple, Inc.
 E8FC5F     (base 16)		Ruckus Wireless
 E8FC60     (base 16)		ELCOM Innovations Private Limited
@@ -38496,6 +38665,7 @@ EC8439     (base 16)		BITMAIN DEVELOPMENT PTE. LTD.
 EC84B4     (base 16)		CIG SHANGHAI CO LTD
 EC852F     (base 16)		Apple, Inc.
 EC86C4     (base 16)		Mellanox Technologies, Inc.
+EC877C     (base 16)		Huawei Device Co., Ltd.
 EC888F     (base 16)		TP-LINK TECHNOLOGIES CO.,LTD.
 EC8892     (base 16)		Motorola Mobility LLC, a Lenovo Company
 EC8914     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
@@ -38514,6 +38684,7 @@ EC8EB5     (base 16)		Hewlett Packard
 EC8F72     (base 16)		Barrot Technology Co.,Ltd.
 EC90C1     (base 16)		Samsung Electronics Co.,Ltd
 EC9161     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
+EC920E     (base 16)		Silicon Laboratories
 EC9233     (base 16)		Eddyfi NDT Inc
 EC9327     (base 16)		MEMMERT GmbH + Co. KG
 EC9365     (base 16)		Mapper.ai, Inc.
@@ -38754,6 +38925,7 @@ F026F8     (base 16)		Worldcns Co.,Ltd.
 F0272D     (base 16)		Amazon Technologies Inc.
 F02745     (base 16)		F-Secure Corporation
 F02765     (base 16)		Murata Manufacturing Co., Ltd.
+F0276E     (base 16)		AltoBeam Inc.
 F027A0     (base 16)		Apple, Inc.
 F02929     (base 16)		Cisco Systems, Inc
 F02A23     (base 16)		Creative Next Design
@@ -38974,6 +39146,7 @@ F0B61E     (base 16)		Intel Corporate
 F0B661     (base 16)		eero inc.
 F0B6EB     (base 16)		Poslab Technology Co., Ltd.
 F0B715     (base 16)		Huawei Device Co., Ltd.
+F0B8F7     (base 16)		Cisco Systems, Inc
 F0B968     (base 16)		ITEL MOBILE LIMITED
 F0BC50     (base 16)		Mellanox Technologies, Inc.
 F0BCC8     (base 16)		MaxID (Pty) Ltd
@@ -39469,6 +39642,7 @@ F4DCF9     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 F4DD06     (base 16)		Samsung Electronics Co.,Ltd
 F4DD9E     (base 16)		GoPro
 F4DE0C     (base 16)		ESPOD Ltd.
+F4DE4D     (base 16)		Nanjing Qinheng Microelectronics Co., Ltd.
 F4DEAF     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 F4E11E     (base 16)		Texas Instruments
 F4E142     (base 16)		Delta Elektronika BV
@@ -39529,6 +39703,7 @@ F4FE3E     (base 16)		Apple, Inc.
 F4FEFB     (base 16)		Samsung Electronics Co.,Ltd
 F8009D     (base 16)		INTRACOM DEFENSE S.A.
 F800A1     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
+F800C6     (base 16)		GD Midea Air-Conditioning Equipment Co.,Ltd.
 F80113     (base 16)		HUAWEI TECHNOLOGIES CO.,LTD
 F801B4     (base 16)		LG Electronics
 F80278     (base 16)		IEEE Registration Authority
@@ -39635,6 +39810,7 @@ F8345A     (base 16)		Hitron Technologies. Inc
 F834E5     (base 16)		vivo Mobile Communication Co., Ltd.
 F83553     (base 16)		Magenta Research Ltd.
 F835DD     (base 16)		Gemtek Technology Co., Ltd.
+F835F5     (base 16)		CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.
 F8369B     (base 16)		Texas Instruments
 F83869     (base 16)		LG Electronics
 F83880     (base 16)		Apple, Inc.
@@ -40069,6 +40245,7 @@ FC2422     (base 16)		Hangzhou Ezviz Software Co.,Ltd.
 FC253F     (base 16)		Apple, Inc.
 FC2640     (base 16)		Huawei Device Co., Ltd.
 FC268C     (base 16)		Signify B.V.
+FC2731     (base 16)		EM Microelectronic
 FC27A2     (base 16)		TRANS ELECTRIC CO., LTD.
 FC29E3     (base 16)		Infinix mobility limited
 FC29F3     (base 16)		McPay Co.,LTD.
